@@ -1,0 +1,28 @@
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+*.user
+*.suo
+*.pfx
+*.pem
+*.key
+appsettings.Local.json
+appsettings.Development.json
+# IDE y compilación
+.vs/
+.idea/
+bin/
+obj/
+__pycache__/
+node_modules/
+# Respaldos y datos locales
+*.bak
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.dump
+# Sistema operativo
+.DS_Store
+Thumbs.db
