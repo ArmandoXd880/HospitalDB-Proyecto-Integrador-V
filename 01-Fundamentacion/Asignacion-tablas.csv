@@ -1,0 +1,113 @@
+tabla,modulo,responsable,rama
+dbo.pacientes,Pacientes,Armando,desarrollo-a
+dbo.contactos_emergencia,Pacientes,Armando,desarrollo-a
+dbo.alergias,Pacientes,Armando,desarrollo-a
+dbo.pacientes_alergias,Pacientes,Armando,desarrollo-a
+dbo.antecedentes_medicos_familiares,Pacientes,Armando,desarrollo-a
+dbo.aseguradoras,Pacientes,Armando,desarrollo-a
+dbo.polizas_seguro,Pacientes,Armando,desarrollo-a
+dbo.pacientes_seguros,Pacientes,Armando,desarrollo-a
+dbo.discapacidades,Pacientes,Armando,desarrollo-a
+dbo.pacientes_discapacidades,Pacientes,Armando,desarrollo-a
+dbo.tutores_responsables,Pacientes,Armando,desarrollo-a
+dbo.tipos_cita,Citas y consultas,Armando,desarrollo-a
+dbo.estatus_citas,Citas y consultas,Armando,desarrollo-a
+dbo.citas,Citas y consultas,Armando,desarrollo-a
+dbo.motivos_consulta,Citas y consultas,Armando,desarrollo-a
+dbo.catalogo_cie10,Citas y consultas,Armando,desarrollo-a
+dbo.consultas,Citas y consultas,Armando,desarrollo-a
+dbo.diagnosticos,Citas y consultas,Armando,desarrollo-a
+dbo.signos_vitales,Citas y consultas,Armando,desarrollo-a
+dbo.notas_medicas,Citas y consultas,Armando,desarrollo-a
+dbo.expedientes_clinicos,Hospitalización y expediente,Armando,desarrollo-a
+dbo.admisiones,Hospitalización y expediente,Armando,desarrollo-a
+dbo.tipos_alta,Hospitalización y expediente,Armando,desarrollo-a
+dbo.altas_medicas,Hospitalización y expediente,Armando,desarrollo-a
+dbo.hospitalizaciones,Hospitalización y expediente,Armando,desarrollo-a
+dbo.tipos_cirugia,Hospitalización y expediente,Armando,desarrollo-a
+dbo.cirugias,Hospitalización y expediente,Armando,desarrollo-a
+dbo.procedimientos_medicos,Hospitalización y expediente,Armando,desarrollo-a
+dbo.consentimientos_informados,Hospitalización y expediente,Armando,desarrollo-a
+dbo.evolucion_pacientes,Hospitalización y expediente,Armando,desarrollo-a
+dbo.tipos_estudio_laboratorio,Laboratorio e imagenología,Armando,desarrollo-a
+dbo.estudios_laboratorio,Laboratorio e imagenología,Armando,desarrollo-a
+dbo.resultados_laboratorio,Laboratorio e imagenología,Armando,desarrollo-a
+dbo.tipos_estudio_imagenologia,Laboratorio e imagenología,Armando,desarrollo-a
+dbo.estudios_imagenologia,Laboratorio e imagenología,Armando,desarrollo-a
+dbo.resultados_imagenologia,Laboratorio e imagenología,Armando,desarrollo-a
+dbo.ordenes_medicas,Laboratorio e imagenología,Armando,desarrollo-a
+dbo.detalle_ordenes_medicas,Laboratorio e imagenología,Armando,desarrollo-a
+dbo.departamentos_rh,Recursos humanos,Armando,desarrollo-a
+dbo.puestos,Recursos humanos,Armando,desarrollo-a
+dbo.tipos_contrato,Recursos humanos,Armando,desarrollo-a
+dbo.empleados,Recursos humanos,Armando,desarrollo-a
+dbo.especialidades_medicas,Recursos humanos,Armando,desarrollo-a
+dbo.doctores,Recursos humanos,Armando,desarrollo-a
+dbo.doctores_especialidades,Recursos humanos,Armando,desarrollo-a
+dbo.cedulas_profesionales,Recursos humanos,Armando,desarrollo-a
+dbo.turnos,Recursos humanos,Armando,desarrollo-a
+dbo.horarios_empleados,Recursos humanos,Armando,desarrollo-a
+dbo.contratos_laborales,Recursos humanos,Armando,desarrollo-a
+dbo.nominas,Recursos humanos,Armando,desarrollo-a
+dbo.asistencias,Recursos humanos,Armando,desarrollo-a
+dbo.vacaciones_permisos,Recursos humanos,Armando,desarrollo-a
+dbo.capacitaciones,Recursos humanos,Armando,desarrollo-a
+dbo.tipos_sangre,Catálogos generales,Armando,desarrollo-a
+dbo.generos,Catálogos generales,Armando,desarrollo-a
+dbo.estados_civiles,Catálogos generales,Armando,desarrollo-a
+dbo.usuarios,Seguridad y auditoría,Josue,desarrollo-b
+dbo.roles,Seguridad y auditoría,Josue,desarrollo-b
+dbo.permisos,Seguridad y auditoría,Josue,desarrollo-b
+dbo.roles_permisos,Seguridad y auditoría,Josue,desarrollo-b
+dbo.bitacora_auditoria,Seguridad y auditoría,Josue,desarrollo-b
+dbo.paises,Catálogos restantes,Josue,desarrollo-b
+dbo.estados,Catálogos restantes,Josue,desarrollo-b
+dbo.ciudades,Catálogos restantes,Josue,desarrollo-b
+dbo.codigos_postales,Catálogos restantes,Josue,desarrollo-b
+dbo.ocupaciones,Catálogos restantes,Josue,desarrollo-b
+dbo.monedas,Catálogos restantes,Josue,desarrollo-b
+dbo.unidades_medida,Catálogos restantes,Josue,desarrollo-b
+dbo.tipos_movimiento_inventario,Catálogos restantes,Josue,desarrollo-b
+dbo.hospitales,Infraestructura hospitalaria,Josue,desarrollo-b
+dbo.edificios,Infraestructura hospitalaria,Josue,desarrollo-b
+dbo.pisos,Infraestructura hospitalaria,Josue,desarrollo-b
+dbo.areas,Infraestructura hospitalaria,Josue,desarrollo-b
+dbo.consultorios,Infraestructura hospitalaria,Josue,desarrollo-b
+dbo.quirofanos,Infraestructura hospitalaria,Josue,desarrollo-b
+dbo.habitaciones,Infraestructura hospitalaria,Josue,desarrollo-b
+dbo.camas,Infraestructura hospitalaria,Josue,desarrollo-b
+dbo.almacenes,Infraestructura hospitalaria,Josue,desarrollo-b
+dbo.categorias_medicamentos,Farmacia,Josue,desarrollo-b
+dbo.laboratorios_farmaceuticos,Farmacia,Josue,desarrollo-b
+dbo.medicamentos,Farmacia,Josue,desarrollo-b
+dbo.presentaciones_medicamentos,Farmacia,Josue,desarrollo-b
+dbo.interacciones_medicamentos,Farmacia,Josue,desarrollo-b
+dbo.recetas_medicas,Farmacia,Josue,desarrollo-b
+dbo.detalle_recetas,Farmacia,Josue,desarrollo-b
+dbo.proveedores,Farmacia,Josue,desarrollo-b
+dbo.lotes_medicamentos,Farmacia,Josue,desarrollo-b
+dbo.inventario_farmacia,Farmacia,Josue,desarrollo-b
+dbo.movimientos_inventario_farmacia,Farmacia,Josue,desarrollo-b
+dbo.devoluciones_farmacia,Farmacia,Josue,desarrollo-b
+dbo.compras_farmacia,Farmacia,Josue,desarrollo-b
+dbo.detalle_compras_farmacia,Farmacia,Josue,desarrollo-b
+dbo.categorias_insumos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.fabricantes_insumos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.insumos_medicos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.proveedores_insumos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.lotes_insumos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.inventario_insumos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.movimientos_inventario_insumos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.compras_insumos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.detalle_compras_insumos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.equipos_medicos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.mantenimientos_equipos,Insumos y equipamiento,Josue,desarrollo-b
+dbo.servicios_hospitalarios,Administración y facturación,Josue,desarrollo-b
+dbo.precios_servicios,Administración y facturación,Josue,desarrollo-b
+dbo.convenios_empresariales,Administración y facturación,Josue,desarrollo-b
+dbo.cuentas_pacientes,Administración y facturación,Josue,desarrollo-b
+dbo.cargos_cuenta_paciente,Administración y facturación,Josue,desarrollo-b
+dbo.metodos_pago,Administración y facturación,Josue,desarrollo-b
+dbo.facturas,Administración y facturación,Josue,desarrollo-b
+dbo.detalle_facturas,Administración y facturación,Josue,desarrollo-b
+dbo.pagos,Administración y facturación,Josue,desarrollo-b

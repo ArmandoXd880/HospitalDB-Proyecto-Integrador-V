@@ -2,7 +2,10 @@
 
 - main: versiones consolidadas y revisadas.
 - develop: integración y pruebas.
-- desarrollo-a y desarrollo-b: aportaciones individuales; asignación definitiva pendiente.
+- desarrollo-a: Armando (56 tablas).
+- desarrollo-b: Josue (56 tablas).
+
+La [matriz de responsabilidades](01-Fundamentacion/Matriz-de-responsabilidades.md) identifica todas las tablas y sus responsables. Las actividades globales de las otras materias se acordarán por separado.
 
 Antes de trabajar, actualizar la rama propia desde develop. Cada integrante registra sus commits con su cuenta y abre un Pull Request hacia develop, indicando entregable, tablas afectadas y pruebas realizadas. Revisar entre ambos los cambios y resolver conflictos antes de integrar. Promover a main cuando se haya revisado el avance.
 

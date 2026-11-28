@@ -21,7 +21,8 @@ Diseñar, documentar y validar un sistema de información hospitalario que integ
 ## Estado inicial
 
 - [x] Esquema inicial SQL Server incorporado (112 declaraciones CREATE TABLE).
-- [ ] Confirmar distribución de autoría y validar integridad, catálogos y normalización.
+- [x] Registrar distribución nominal: Armando (56 tablas) y Josue (56 tablas).
+- [ ] Validar integridad, catálogos y normalización; confirmar cantidad por integrante con el docente.
 - [ ] Ejecutar y probar SQL Server; preparar DML con datos ficticios.
 - [ ] Elegir e implementar motor libre y probar Hot Swap.
 - [ ] Documentar modelos y 10 consultas con álgebra relacional.
@@ -32,7 +33,7 @@ La versión SQL inicial no se ha ejecutado ni certificado. Consultar [instruccio
 
 ## Colaboración
 
-Dos integrantes; al menos 50 tablas por persona. La asignación propuesta está pendiente de aceptación por el equipo. Consultar [CONTRIBUTING.md](CONTRIBUTING.md). Cada estudiante debe conservar su repositorio público individual conforme a las instrucciones docentes; confirmar si se acepta un fork.
+Dos integrantes; al menos 50 tablas por persona. Armando trabaja en `desarrollo-a` (pacientes, citas, hospitalización, laboratorio, recursos humanos y tres catálogos); Josue en `desarrollo-b` (seguridad, infraestructura, farmacia, insumos, facturación y catálogos restantes). Consultar la [matriz de responsabilidades](01-Fundamentacion/Matriz-de-responsabilidades.md) y la [asignación nominal CSV](01-Fundamentacion/Asignacion-tablas.csv). Consultar [CONTRIBUTING.md](CONTRIBUTING.md). Cada estudiante debe conservar su repositorio público individual conforme a las instrucciones docentes; confirmar si se acepta un fork.
 
 ## Seguridad
 
