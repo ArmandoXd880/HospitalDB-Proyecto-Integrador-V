@@ -1,6 +1,6 @@
 # Matriz de responsabilidades — HospitalDB
 
-Distribución acordada por Armando para los dos integrantes. Esquema base: 112 tablas SQL Server, 56 por integrante. Una sola base integrada; la autoría identifica la responsabilidad funcional y técnica de cada tabla, no bases separadas. Confirmar con el docente que acepta 56 tablas por persona.
+Distribución acordada por para los dos integrantes. Esquema base: 112 tablas SQL Server, 56 por integrante. Una sola base integrada; la autoría identifica la responsabilidad funcional y técnica de cada tabla, no bases separadas. Confirmar con el docente que acepta 56 tablas por persona.
 
 | Integrante | Rama | Módulo | Tablas |
 |---|---|---|---:|
